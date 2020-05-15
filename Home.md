@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ![](http://doris.apache.org/images/doris-logo-1.png)
 
 Welcome to the Doris wiki!
@@ -75,3 +76,6 @@ Please visit official site：http://doris.incubator.apache.org/
 17. [Doris FAQ](https://github.com/apache/incubator-doris/wiki/Doris-FAQ)
 
     这里记录了 Doris 使用过程中可能遇到的各种问题，会不定期更新。如果您在使用过程中遇到问题，可以先在这里查看是否已经得到解决。
+=======
+Welcome to the incubator-doris wiki!
+>>>>>>> 7141bcc5a9f725f9bf07e5164b7cfe65bddfb7aa
